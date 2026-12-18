@@ -22,7 +22,7 @@ for i in range(0,len(qestions)):
   print(f"a. {qestions[i][1]}      b.{qestions[i][2]}")
   print(f"c. {qestions[i][3]}      d.{qestions[i][4]}")
 
-  reply = str(input("Enter your answer:")
+  reply = str(input("Enter your answer:"))
   if(reply == qestions[i][5]):
     print(f"Correct answear, you have win Rs.{levels[i]}")
     
